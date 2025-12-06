@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 "# landing-2.0"  
+# landing-2.0
